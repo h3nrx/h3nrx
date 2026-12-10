@@ -17,7 +17,7 @@ Free, open source, no accounts, no tracking.
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <a href="https://github.com/h3nrx/pc-dashboard"><img src="https://raw.githubusercontent.com/h3nrx/pc-dashboard/main/src-tauri/icons/icon.png" width="64" alt=""></a>
 <h3><a href="https://github.com/h3nrx/pc-dashboard">PC Dashboard</a></h3>
 One calm window for everything on your Windows PC: stats, clips, crosshair, sound, notes, calendar and AirPlay.
@@ -26,7 +26,7 @@ One calm window for everything on your Windows PC: stats, clips, crosshair, soun
 <br>
 <sub>Windows · Rust · Tauri</sub>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <a href="https://github.com/h3nrx/homeserver"><img src="https://raw.githubusercontent.com/h3nrx/homeserver/main/server/bio/site/img/default-logo-192.png" width="64" alt=""></a>
 <h3><a href="https://github.com/h3nrx/homeserver">Homeserver</a></h3>
 Turn an old laptop into your own server: website, admin panel, Minecraft, Discord bots and a file host.
@@ -35,7 +35,9 @@ Turn an old laptop into your own server: website, admin panel, Minecraft, Discor
 <br>
 <sub>Ubuntu Server · Docker · Node.js</sub>
 </td>
-<td width="33%" align="center" valign="top">
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 <a href="https://github.com/h3nrx/roblox-launcher"><img src="https://raw.githubusercontent.com/h3nrx/roblox-launcher/main/src-tauri/icons/icon.png" width="64" alt=""></a>
 <h3><a href="https://github.com/h3nrx/roblox-launcher">Roblox Launcher</a></h3>
 Every Roblox account, one launch: several clients side by side, rejoin, restart and live stats.
@@ -43,6 +45,15 @@ Every Roblox account, one launch: several clients side by side, rejoin, restart 
 <a href="https://github.com/h3nrx/roblox-launcher/releases/latest"><img src="https://img.shields.io/github/v/release/h3nrx/roblox-launcher?style=flat-square&color=111&label=release" alt="release"></a>
 <br>
 <sub>Windows · Rust · Tauri</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/h3nrx/code-pad"><img src="https://raw.githubusercontent.com/h3nrx/code-pad/main/assets/icon.png" width="64" alt=""></a>
+<h3><a href="https://github.com/h3nrx/code-pad">Code Pad</a></h3>
+A code editor between Notepad and VS Code: file tree, tabs, quick search, themes and smooth animations.
+<br><br>
+<a href="https://github.com/h3nrx/code-pad/releases/latest"><img src="https://img.shields.io/github/v/release/h3nrx/code-pad?style=flat-square&color=111&label=release" alt="release"></a>
+<br>
+<sub>Windows · Rust · egui</sub>
 </td>
 </tr>
 </table>
